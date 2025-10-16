@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Redirigiendo...</title>
+    <script>
+    const lang = navigator.language || navigator.userLanguage;
+
+    if (lang.includes("es-CO")) {
+        window.location.href = "https://amazon.com.co/miproducto";
+    } else if (lang.includes("es-ES")) {
+        window.location.href = "https://amazon.es/miproducto";
+    } else {
+        window.location.href = "https://amazon.com/miproducto";
+    }
+    </script>
+</head>
+<body>
+    <p>Redirigiendo a tu tienda...</p>
+</body>
+</html>
